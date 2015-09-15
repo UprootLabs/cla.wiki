@@ -11,3 +11,8 @@ Note: By default, GitHub doesn't show your organisation membership publicly. So 
 
 ## Setup SSH
 It is best to use Git with the SSH protocol. [This page](https://help.github.com/articles/generating-ssh-keys/) explains how to set up SSH with GitHub.
+
+### Signing the CLA
+If you contribute significant changes to our open-source projects and are not an employee or intern, then we require you to sign the [CLA](https://github.com/UprootLabs/cla) (Contributor License Agreement).
+
+The CLA protects both you, the contributor, and us,the recipient of the contribution. A FAQ is available on the above link.
